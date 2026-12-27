@@ -1,0 +1,19 @@
+Title: Scholarship and Fee Reimbursement Notice
+Type: notice
+Date: 2026-08-20
+Status: active
+Regulation: all
+Branch: all
+
+NOTE: SAMPLE FICTIONAL DOCUMENT for demonstration only.
+
+## Eligibility
+Students eligible for government fee reimbursement must apply through the state scholarship portal.
+The college verifies applications only after the student submits the online application number and income certificate at the scholarship cell.
+
+## Documents Required
+Income certificate, caste certificate if applicable, Aadhaar card copy, previous year marks memo, and bank passbook copy.
+
+## Last Date
+The last date to submit scholarship documents at the college scholarship cell is 30 September 2026.
+Late submissions are not forwarded to the government for processing.

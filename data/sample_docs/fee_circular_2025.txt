@@ -1,0 +1,15 @@
+Title: Fee Payment Circular 2025
+Type: circular
+Date: 2025-07-02
+Status: superseded
+Regulation: all
+Branch: all
+
+NOTE: SAMPLE FICTIONAL DOCUMENT for demonstration only. This circular is OLD and superseded.
+
+## Last Date
+The last date for payment of tuition fee for the academic year 2025-26 without a late fee is 5 August 2025.
+Payment after this date attracts a late fee of Rs 50 per day.
+
+## Fee Structure
+The annual tuition fee for the B.Tech programme is Rs 90,000 per year.

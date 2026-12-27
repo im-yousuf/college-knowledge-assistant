@@ -1,0 +1,23 @@
+Title: Hostel Rules and Regulations
+Type: policy
+Date: 2026-06-10
+Status: active
+Regulation: all
+Branch: all
+
+NOTE: SAMPLE FICTIONAL DOCUMENT for demonstration only.
+
+## Timings
+Hostel residents must be inside the hostel premises by 9:00 PM on all days.
+Students returning later must obtain prior written permission from the warden.
+Visitors are allowed only in the visitors lounge between 4:00 PM and 6:00 PM on Sundays.
+
+## Mess
+The mess provides breakfast from 7:30 AM to 9:00 AM, lunch from 12:30 PM to 2:00 PM and dinner from 7:30 PM to 9:00 PM.
+Mess charges are Rs 3,500 per month and are collected at the beginning of every month.
+
+## Rules
+Electrical appliances such as heaters and induction stoves are not permitted in rooms.
+Ragging in any form is strictly prohibited and is a punishable offence.
+Students must keep their rooms clean. Room inspection is conducted every month by the hostel committee.
+Leaving the campus overnight requires a leave form signed by the warden and the parent.

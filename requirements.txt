@@ -1,0 +1,10 @@
+rank-bm25
+scikit-learn
+pypdf
+python-docx
+streamlit
+pytest
+# Optional upgrades (see README):
+# sentence-transformers   # semantic embeddings, multilingual retrieval
+# requests                # for the Ollama local model hook
+# anthropic               # for the hosted model hook

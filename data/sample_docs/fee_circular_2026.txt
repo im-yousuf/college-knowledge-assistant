@@ -1,0 +1,23 @@
+Title: Fee Payment Circular 2026
+Type: circular
+Date: 2026-07-01
+Status: active
+Supersedes: Fee Payment Circular 2025
+Regulation: all
+Branch: all
+
+NOTE: SAMPLE FICTIONAL DOCUMENT for demonstration only.
+
+## Last Date
+The last date for payment of tuition fee for the academic year 2026-27 without a late fee is 10 August 2026.
+Payment after this date attracts a late fee of Rs 100 per day, subject to a maximum of Rs 3000.
+
+## Fee Structure
+The annual tuition fee for the B.Tech programme is Rs 95,000 per year.
+The university examination fee is paid separately in each semester at the time of exam registration.
+The bus fee is charged separately as per the transport circular.
+
+## Mode of Payment
+Fees can be paid online through the college payment portal or by demand draft drawn in favour of the Principal.
+Cash payments are not accepted at the accounts office.
+The receipt must be preserved and shown on request for scholarship verification.

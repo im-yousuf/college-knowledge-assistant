@@ -1,0 +1,22 @@
+Title: Academic Calendar 2026-27
+Type: calendar
+Date: 2026-06-15
+Status: active
+Regulation: all
+Branch: all
+
+NOTE: SAMPLE FICTIONAL DOCUMENT for demonstration only.
+
+## Semester Dates
+The odd semester begins on 3 August 2026 and classes end on 28 November 2026.
+The even semester begins on 4 January 2027 and classes end on 30 April 2027.
+
+## Examinations
+Mid-semester examinations for the odd semester are held from 28 September to 3 October 2026.
+End-semester examinations for the odd semester begin on 7 December 2026.
+Practical examinations are conducted in the last week of classes, before the end-semester theory examinations.
+
+## Holidays
+The college remains closed for Dussehra from 19 October to 21 October 2026.
+Winter break is from 24 December 2026 to 1 January 2027.
+There are no classes on Sundays and on public holidays declared by the government.

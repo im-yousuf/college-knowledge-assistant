@@ -1,0 +1,20 @@
+Title: Training and Placement Policy
+Type: policy
+Date: 2026-06-25
+Status: active
+Regulation: all
+Branch: all
+
+NOTE: SAMPLE FICTIONAL DOCUMENT for demonstration only.
+
+## Eligibility for Campus Drives
+A student must have no active backlogs and at least 65 percent aggregate marks to be eligible for campus recruitment drives.
+Students must register on the placement portal before the first drive of the academic year.
+
+## One Offer Policy
+A student who accepts a package below 5 LPA may attend further drives only for packages at least 1.5 times the earlier offer.
+A student who accepts a package of 5 LPA or above is not eligible for further drives.
+
+## Training
+Aptitude and coding training sessions are conducted from the third semester onwards.
+Attendance in the training sessions is mandatory for students who register for placements.
